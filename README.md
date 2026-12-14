@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%">
+  <img src="gitprofile.png" width="100%" alt="Hemanth Kumar - Java Full Stack Developer"/>
 </p>
 
 
